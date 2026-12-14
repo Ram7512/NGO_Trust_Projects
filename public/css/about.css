@@ -12,7 +12,7 @@ body {
     position: relative;
     display: flex;
     align-items: center;
-    background: url("../images/abouthero.jpeg") center/cover no-repeat;
+    background: url("../images/banner.webp") center/cover no-repeat;
 }
 
 .about-hero>.container {
@@ -1032,7 +1032,7 @@ body {
 .about-cta {
     background-image:
         linear-gradient(rgba(32, 43, 41, .62), rgba(32, 43, 41, .72)),
-        url("../images/hero2-banner.jpg");
+        url("../images/banner.webp");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;

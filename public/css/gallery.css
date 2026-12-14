@@ -13,7 +13,7 @@ body {
     display: flex;
     align-items: center;
     background:
-        url("../images/galleryhero.jpg") center/cover no-repeat;
+        url("../images/galleryhero.jpeg") center/cover no-repeat;
 }
 
 .gallery-hero-overlay {
@@ -245,7 +245,7 @@ body {
 .about-cta {
     background-image:
         linear-gradient(rgba(32, 43, 41, .62), rgba(32, 43, 41, .72)),
-        url("../images/hero2-banner.jpg");
+        url("../images/banner.webp");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
