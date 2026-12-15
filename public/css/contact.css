@@ -11,7 +11,7 @@ body {
     position: relative;
     display: flex;
     align-items: center;
-    background: url("../images/CommunitySupport.jpeg") center/cover no-repeat;
+    background: url("../images/contacthero1.jpeg") center/cover no-repeat;
 }
 
 .contact-hero-overlay {
