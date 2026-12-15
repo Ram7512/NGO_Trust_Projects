@@ -187,35 +187,39 @@ if (galleryGrids.length > 0) {
    GALLERY FILTER
 ================================= */
 
-const filterButtons = document.querySelectorAll(".gallery-filter");
+document.addEventListener("DOMContentLoaded", () => {
 
-const galleryCards = document.querySelectorAll(".gallery-card");
+    const filterButtons = document.querySelectorAll(".gallery-filter");
+    const galleryCards = document.querySelectorAll(".gallery-card");
 
-filterButtons.forEach((button) => {
+    filterButtons.forEach((button) => {
 
-    button.addEventListener("click", () => {
+        button.addEventListener("click", () => {
 
-        // Active button change
-        filterButtons.forEach((btn) => {
-            btn.classList.remove("active");
-        });
+            filterButtons.forEach((btn) => {
+                btn.classList.remove("active");
+            });
 
-        button.classList.add("active");
+            button.classList.add("active");
 
-        const selectedCategory = button.dataset.filter;
+            const selectedCategory = button.dataset.filter;
 
-        // Filter images
-        galleryCards.forEach((card) => {
+            galleryCards.forEach((card) => {
 
-            const cardCategory = card.dataset.category;
+                const cardCategory = card.dataset.category;
 
-            if (
-                selectedCategory === "all" ||
-                selectedCategory === cardCategory
-            ) {
-                card.classList.remove("hide");
-            } else {
-                card.classList.add("hide");
+                const shouldShow =
+                    selectedCategory === "all" ||
+                    selectedCategory === cardCategory;
+
+                card.classList.toggle("hide", !shouldShow);
+
+            });
+
+             if (typeof AOS !== "undefined") {
+                requestAnimationFrame(() => {
+                    AOS.refreshHard();
+                });
             }
 
         });
@@ -223,4 +227,3 @@ filterButtons.forEach((button) => {
     });
 
 });
-

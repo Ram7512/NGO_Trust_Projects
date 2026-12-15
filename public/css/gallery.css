@@ -234,7 +234,7 @@ body {
 /* FILTER ANIMATION */
 
 .gallery-card.hide {
-    display: none;
+    display: none !important
 }
 
 /* =================================

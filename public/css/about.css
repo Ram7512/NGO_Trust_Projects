@@ -1367,7 +1367,7 @@ body {
     .story-image-frame img,
     .purpose-image img,
     .approach-image img {
-        object-fit: contain;
+        object-fit: cover;
         background-color: #f3f3f3;
     }
 }
