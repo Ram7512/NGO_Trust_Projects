@@ -517,6 +517,11 @@ body {
     overflow-wrap: anywhere;
 }
 
+.organization-detail a{
+    text-decoration: none;
+    color: #666;
+}
+
 .organization-detail p strong {
     color: #c64e44;
     font-weight: 700;
