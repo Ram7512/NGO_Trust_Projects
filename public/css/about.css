@@ -691,6 +691,190 @@ body {
     margin: 5px 0 0;
 }
 
+/* =================================
+   PROJECT OBJECTIVES SECTION
+================================= */
+
+.project-objectives {
+    padding: 50px 0;
+    background: var(--sanp-light);
+    overflow: hidden;
+}
+
+
+/* SECTION HEADING */
+
+.objectives-heading {
+    max-width: 850px;
+    margin: 0 auto 40px;
+}
+
+.objectives-heading h2 {
+    margin: 12px 0;
+}
+
+
+/* OBJECTIVES GRID */
+
+.objectives-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* OBJECTIVE CARD */
+
+.objective-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 30px 26px;
+    min-height: 350px;
+    background: var(--sanp-white);
+    border: 1px solid var(--sanp-border);
+    border-radius: 16px;
+    box-shadow: var(--sanp-shadow);
+    transition: all 0.35s ease;
+}
+
+
+/* CARD HOVER */
+
+.objective-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--sanp-primary);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+
+/* CARD TOP */
+
+.objective-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.objective-number {
+    color: var(--sanp-primary);
+    font-size: 25px;
+    font-weight: 800;
+}
+
+
+/* ICON */
+
+.objective-icon {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    border: 2px solid var(--sanp-primary);
+    border-radius: 50%;
+    color: var(--sanp-primary);
+    background: var(--sanp-white);
+    font-size: 24px;
+    transition: all 0.35s ease;
+}
+
+.objective-card:hover .objective-icon {
+    color: var(--sanp-white);
+    background: var(--sanp-primary);
+}
+
+
+/* CARD HEADING */
+
+.objective-card h3 {
+    color: #171717;
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+
+/* CARD DESCRIPTION */
+
+.objective-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+
+/* CARD BOTTOM */
+
+.objective-card-bottom {
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid var(--sanp-border);
+}
+
+.objective-card-bottom span {
+    color: var(--sanp-primary);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 991px) {
+
+    .objectives-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .objective-card {
+        min-height: 340px;
+    }
+
+}
+
+
+@media (max-width: 575px) {
+
+    .project-objectives {
+        padding: 52px 0;
+    }
+
+    .objectives-heading {
+        margin-bottom: 30px;
+    }
+
+    .objectives-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .objective-card {
+        min-height: auto;
+        padding: 25px 22px;
+    }
+
+    .objective-card-top {
+        margin-bottom: 20px;
+    }
+
+    .objective-card h3 {
+        font-size: 18px;
+    }
+
+    .objective-card p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+}
+
+
 /* Journey */
 /* ==============================
    ABOUT JOURNEY SECTION
@@ -712,7 +896,7 @@ body {
     align-items: end;
     gap: 50px;
     margin-bottom: 65px; */
-} 
+}
 
 /* .journey-heading-content {
     max-width: 600px;
@@ -883,48 +1067,6 @@ body {
 }
 
 
-/* CURRENT CARD
-
-.journey-current-card {
-    background: #1e4934;
-    border-color: #1e4934;
-}
-
-.journey-current-card .journey-index {
-    color: rgba(255, 255, 255, 0.55);
-}
-
-.journey-current-card .journey-icon {
-    background: rgba(255, 255, 255, 0.12);
-    color: #ffffff;
-}
-
-.journey-current-card .journey-year {
-    color: #f3b65c;
-}
-
-.journey-current-card h3 {
-    color: #ffffff;
-}
-
-.journey-current-card p {
-    color: rgba(255, 255, 255, 0.75);
-}
-
-.journey-current-card .journey-card-bottom {
-    border-top-color: rgba(255, 255, 255, 0.15);
-}
-
-.journey-current-card .journey-card-bottom span,
-.journey-current-card .journey-card-bottom i {
-    color: #f3b65c;
-}
-
-.journey-current-card:hover {
-    background: #26583e;
-    border-color: #26583e;
-} */
-
 
 /* FOOTER MESSAGE */
 
@@ -1085,7 +1227,7 @@ body {
 }
 
 .about-cta .journey-footer {
-    margin: 35px 0 0;    
+    margin: 35px 0 0;
     padding: 15px 10px;
     background: rgba(255, 255, 255, .12);
     border: 1px solid rgba(255, 255, 255, .2);
