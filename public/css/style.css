@@ -1604,28 +1604,6 @@ img {
     display: block;
 }
 
-.achievement-label {
-
-    position: absolute;
-
-    bottom: 25px;
-
-    left: 25px;
-
-    background: white;
-
-    color: red;
-
-    padding: 16px 28px;
-
-    border-radius: 15px;
-
-    font-weight: 600;
-
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
 
 .section-subtitle {
 
@@ -2983,14 +2961,6 @@ blockquote {
         aspect-ratio: 4 / 3;
         object-fit: cover;
         border-radius: 20px;
-    }
-
-    .achievement-label {
-        left: 12px;
-        bottom: 12px;
-        padding: 10px 14px;
-        font-size: 13px;
-        border-radius: 12px;
     }
 
     .achievement-content h2 {
