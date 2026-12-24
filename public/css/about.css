@@ -1504,6 +1504,282 @@ body {
     }
 }
 
+/* Administrative office and achievements: editorial layout scoped to this section */
+.about-journey-section .about-journey-office {
+    margin-bottom: 58px;
+}
+
+.about-journey-section .about-journey-section-heading {
+    margin-bottom: 24px;
+}
+
+.about-journey-section .about-journey-section-heading h2 {
+    margin: 10px 0 0;
+    color: #171717;
+    font-size: 35px;
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.about-journey-section .about-journey-office-columns {
+    display: flex;
+    align-items: flex-start;
+    gap: 48px;
+}
+
+.about-journey-section .about-journey-office-locations,
+.about-journey-section .about-journey-office-responsibilities {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.about-journey-section .about-journey-office-responsibilities {
+    padding-left: 30px;
+    border-left: 1px solid var(--sanp-border);
+}
+
+.about-journey-section p {
+    margin: 0 0 16px;
+    color: var(--sanp-text);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.about-journey-section .about-journey-achievements > .about-journey-section-heading {
+    margin-bottom: 30px;
+}
+
+.about-journey-section .about-journey-subsection {
+    padding-top: 25px;
+    border-top: 1px solid var(--sanp-border);
+}
+
+.about-journey-section .about-journey-subsection h3 {
+    margin: 0 0 14px;
+    color: var(--sanp-dark);
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.about-journey-section .about-journey-statistics {
+    display: flex;
+    align-items: stretch;
+    margin: 26px 0 30px;
+}
+
+.about-journey-section .about-journey-statistics p {
+    display: flex;
+    flex: 1 1 0;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    padding: 4px 24px;
+}
+
+.about-journey-section .about-journey-statistics p:first-child {
+    padding-left: 0;
+}
+
+.about-journey-section .about-journey-statistics p + p {
+    border-left: 1px solid var(--sanp-border);
+}
+
+.about-journey-section .about-journey-statistics strong {
+    color: var(--sanp-primary);
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.about-journey-section .about-journey-statistics span {
+    color: var(--sanp-dark);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.about-journey-section .about-journey-education {
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid var(--sanp-border);
+}
+
+.about-journey-section .about-journey-education h3 {
+    margin: 0 0 14px;
+    color: var(--sanp-dark);
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.about-journey-section .about-journey-convergence {
+    margin-top: 30px;
+}
+
+@media (max-width: 767px) {
+    .about-journey-section .about-journey-office-columns {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .about-journey-section .about-journey-office-responsibilities {
+        padding: 18px 0 0;
+        border-top: 1px solid var(--sanp-border);
+        border-left: 0;
+    }
+
+    .about-journey-section .about-journey-statistics {
+        flex-wrap: wrap;
+    }
+
+    .about-journey-section .about-journey-statistics p {
+        padding: 4px 18px;
+    }
+
+    .about-journey-section .about-journey-statistics p:first-child {
+        padding-left: 0;
+    }
+}
+
+@media (max-width: 575px) {
+    .about-journey-section .about-journey-section-heading h2 {
+        font-size: 30px;
+    }
+
+    .about-journey-section .about-journey-subsection h3 {
+        font-size: 19px;
+    }
+
+    .about-journey-section .about-journey-statistics {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .about-journey-section .about-journey-statistics p,
+    .about-journey-section .about-journey-statistics p:first-child {
+        padding: 0;
+    }
+
+    .about-journey-section .about-journey-statistics p + p {
+        padding-top: 14px;
+        border-top: 1px solid var(--sanp-border);
+        border-left: 0;
+    }
+
+    .about-journey-section .about-journey-education h3 {
+        font-size: 19px;
+    }
+}
+
+/* Two-column work and impact layout, scoped to this About section */
+.about-journey-section .about-journey-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: start;
+    gap: clamp(36px, 5vw, 72px);
+}
+
+.about-journey-section .about-journey-work,
+.about-journey-section .about-journey-impact {
+    min-width: 0;
+}
+
+.about-journey-section .about-journey-column-heading {
+    min-height: 116px;
+    margin-bottom: 24px;
+}
+
+.about-journey-section .about-journey-column-heading h2 {
+    margin: 10px 0 0;
+    color: #171717;
+    font-size: 35px;
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.about-journey-section .about-journey-impact {
+    padding-left: clamp(28px, 4vw, 56px);
+    border-left: 1px solid var(--sanp-border);
+}
+
+.about-journey-section .about-journey-work-copy p {
+    margin-bottom: 18px;
+}
+
+.about-journey-section .about-journey-work-image {
+    margin: 30px 0 0;
+}
+
+.about-journey-section .about-journey-work-image img {
+    width: 100%;
+    aspect-ratio: 1.5;
+    object-fit: cover;
+}
+
+.about-journey-section .about-journey-impact > .about-journey-column-heading {
+    min-height: 0;
+    margin-bottom: 10px;
+}
+
+.about-journey-section .about-journey-subsection {
+    padding-top: 14px;
+}
+
+.about-journey-section .about-journey-subsection h3,
+.about-journey-section .about-journey-education h3 {
+    font-size: 20px;
+}
+
+.about-journey-section .about-journey-statistics {
+    margin: 22px 0 26px;
+}
+
+.about-journey-section .about-journey-statistics strong {
+    font-size: 32px;
+}
+
+.about-journey-section .about-journey-education {
+    margin-top: 24px;
+    padding-top: 22px;
+}
+
+.about-journey-section .about-journey-convergence {
+    margin-top: 24px;
+}
+
+@media (max-width: 767px) {
+    .about-journey-section .about-journey-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 38px;
+    }
+
+    .about-journey-section .about-journey-column-heading {
+        min-height: 0;
+        margin-bottom: 22px;
+    }
+
+    .about-journey-section .about-journey-impact {
+        padding: 30px 0 0;
+        border-top: 1px solid var(--sanp-border);
+        border-left: 0;
+    }
+
+    .about-journey-section .about-journey-work-image {
+        margin-top: 24px;
+    }
+}
+
+@media (max-width: 575px) {
+    .about-journey-section .about-journey-column-heading h2 {
+        font-size: 30px;
+    }
+
+    .about-journey-section .about-journey-subsection h3,
+    .about-journey-section .about-journey-education h3 {
+        font-size: 19px;
+    }
+}
+
 
 /* =================================
    SANP EXECUTIVE COMMITTEE
