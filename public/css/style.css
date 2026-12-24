@@ -952,12 +952,6 @@ img {
     border-radius: 20px;
 }
 
-.card-inner {
-    position: relative;
-    width: 100%;
-    height: auto;
-}
-
 .card-front {
     position: relative;
     width: 100%;
@@ -2690,12 +2684,6 @@ blockquote {
 
     .highlight-card {
         height: auto;
-        perspective: none;
-    }
-
-    .card-inner {
-        height: auto;
-        transform: none !important;
     }
 
     .card-front {
